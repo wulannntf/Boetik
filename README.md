@@ -1,67 +1,111 @@
-# Template Laravel
+# Boetik
 
-Welcome !!
+## Deskripsi
 
-## Installation
+Boetik merupakan aplikasi berbasis web yang dibuat menggunakan Laravel untuk membantu proses pendokumentasian dan pengelolaan produk yang dijual. Aplikasi ini memudahkan admin dalam mengelola data produk, pelanggan, transaksi penjualan, dan pembayaran.
 
-Ikuti Langkah-Langkah Berikut:
+## Fitur Utama
 
-1. **Step 1: Move to directory**
-   
-   Run code berikut di Terminal:
+### Home
 
-   ```bash
-   cd Template-Laravel
-   ```
-   
-1. **Step 2: Copy file .env.example**
-   
-   Run code berikut di Terminal:
+Menampilkan halaman utama yang berisi informasi produk yang dijual.
 
-   ```bash
-   copy .env.example .env
-   ```
-   Atau bila error
-    ```bash
-   cp .env.example .env
-   ```
-     
-1. **Step 3: Update Composer**
-   
-   Run code berikut di Terminal:
+### Produk
 
-   ```bash
-   composer update
-   ```
-   
-2. **Step 4: Generate Key Application**
-   
-   Run code berikut di Terminal:
+Menu ini digunakan untuk mengelola data produk, meliputi:
 
-   ```bash
-   php artisan key:generate
-   ```
-3. **Step 5: Migrate**
-   
-   Run code berikut di Terminal:
+- Tambah Produk
+- Pencarian Produk
+- Detail Produk
+- Edit Produk
+- Hapus Produk
 
-   ```bash
-   php artisan migrate
-   ```
-4. **Step 6: Run**
-   
-   Run code berikut di Terminal:
+Data yang ditampilkan:
 
-   ```bash
-   php artisan serve
-   ```
-# Preview
-## **Dashboard**
-![image](https://github.com/uzaannnnnn/Template-Laravel/assets/134914904/fd08ec67-bc79-4e41-8eda-8d78f0925b83)
+- Kode Produk
+- Nama Produk
+- Kategori
+- Harga
+- Stok
 
-## **Library**
-![image](https://github.com/uzaannnnnn/Template-Laravel/assets/134914904/9a3477f0-293b-4276-89f5-fed426ac6cbe)
+### Pelanggan
 
+Menu untuk mengelola data pelanggan.
 
+Fitur:
 
+- Tambah Pelanggan
+- Pencarian Pelanggan
+- Detail Pelanggan
+- Edit Pelanggan
+- Hapus Pelanggan
 
+Data yang ditampilkan:
+
+- Kode Pelanggan
+- Nama
+- Alamat
+- Nomor Telepon
+
+### Penjualan
+
+Menu untuk mengelola transaksi penjualan.
+
+Fitur:
+
+- Tambah Penjualan
+- Pencarian Penjualan
+- Detail Penjualan
+- Edit Penjualan
+- Hapus Penjualan
+
+Data yang ditampilkan:
+
+- Kode Penjualan
+- Kode Produk
+- Kode Pelanggan
+- Tanggal
+- Jumlah
+- Harga
+- Total
+
+### Pembayaran
+
+Menu untuk mengelola data pembayaran.
+
+Fitur:
+
+- Tambah Pembayaran
+- Pencarian Pembayaran
+- Detail Pembayaran
+- Edit Pembayaran
+- Hapus Pembayaran
+
+Data yang ditampilkan:
+
+- Kode Pembayaran
+- Kode Penjualan
+- Tanggal
+- Jumlah Pembayaran
+- Metode Pembayaran
+
+### Logout
+
+Digunakan untuk keluar dari aplikasi.
+
+---
+
+## Teknologi
+
+- Laravel
+- PHP
+- MySQL
+- Bootstrap
+- HTML
+- CSS
+
+---
+
+## Pengembang
+
+Wulan Tri Fatonah
